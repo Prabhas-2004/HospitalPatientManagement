@@ -1,0 +1,437 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|c:\\users\\prabhas.gundavolu\\onedrive - acuvate software private limited\\desktop\\hospital management project\\hospitalappmanagement\\hospitalappmanagement\\services\\patientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|solutionrelative:hospitalappmanagement\\services\\patientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|c:\\users\\prabhas.gundavolu\\onedrive - acuvate software private limited\\desktop\\hospital management project\\hospitalappmanagement\\hospitalappmanagement\\controllers\\appointmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|solutionrelative:hospitalappmanagement\\controllers\\appointmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|c:\\users\\prabhas.gundavolu\\onedrive - acuvate software private limited\\desktop\\hospital management project\\hospitalappmanagement\\hospitalappmanagement\\services\\doctorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|solutionrelative:hospitalappmanagement\\services\\doctorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|c:\\users\\prabhas.gundavolu\\onedrive - acuvate software private limited\\desktop\\hospital management project\\hospitalappmanagement\\hospitalappmanagement\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|solutionrelative:hospitalappmanagement\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|c:\\users\\prabhas.gundavolu\\onedrive - acuvate software private limited\\desktop\\hospital management project\\hospitalappmanagement\\hospitalappmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|solutionrelative:hospitalappmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|c:\\users\\prabhas.gundavolu\\onedrive - acuvate software private limited\\desktop\\hospital management project\\hospitalappmanagement\\hospitalappmanagement\\repositories\\patientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|solutionrelative:hospitalappmanagement\\repositories\\patientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|c:\\users\\prabhas.gundavolu\\onedrive - acuvate software private limited\\desktop\\hospital management project\\hospitalappmanagement\\hospitalappmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|solutionrelative:hospitalappmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|c:\\users\\prabhas.gundavolu\\onedrive - acuvate software private limited\\desktop\\hospital management project\\hospitalappmanagement\\hospitalappmanagement\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|solutionrelative:hospitalappmanagement\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|c:\\users\\prabhas.gundavolu\\onedrive - acuvate software private limited\\desktop\\hospital management project\\hospitalappmanagement\\hospitalappmanagement\\helper\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|solutionrelative:hospitalappmanagement\\helper\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|c:\\users\\prabhas.gundavolu\\onedrive - acuvate software private limited\\desktop\\hospital management project\\hospitalappmanagement\\hospitalappmanagement\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|solutionrelative:hospitalappmanagement\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|c:\\users\\prabhas.gundavolu\\onedrive - acuvate software private limited\\desktop\\hospital management project\\hospitalappmanagement\\hospitalappmanagement\\repositories\\reportrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|solutionrelative:hospitalappmanagement\\repositories\\reportrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|c:\\users\\prabhas.gundavolu\\onedrive - acuvate software private limited\\desktop\\hospital management project\\hospitalappmanagement\\hospitalappmanagement\\services\\appointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|solutionrelative:hospitalappmanagement\\services\\appointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|c:\\users\\prabhas.gundavolu\\onedrive - acuvate software private limited\\desktop\\hospital management project\\hospitalappmanagement\\hospitalappmanagement\\controllers\\doctorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|solutionrelative:hospitalappmanagement\\controllers\\doctorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|c:\\users\\prabhas.gundavolu\\onedrive - acuvate software private limited\\desktop\\hospital management project\\hospitalappmanagement\\hospitalappmanagement\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|solutionrelative:hospitalappmanagement\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|c:\\users\\prabhas.gundavolu\\onedrive - acuvate software private limited\\desktop\\hospital management project\\hospitalappmanagement\\hospitalappmanagement\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|solutionrelative:hospitalappmanagement\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|c:\\users\\prabhas.gundavolu\\onedrive - acuvate software private limited\\desktop\\hospital management project\\hospitalappmanagement\\hospitalappmanagement\\repositories\\doctorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|solutionrelative:hospitalappmanagement\\repositories\\doctorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|c:\\users\\prabhas.gundavolu\\onedrive - acuvate software private limited\\desktop\\hospital management project\\hospitalappmanagement\\hospitalappmanagement\\repositories\\appointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|solutionrelative:hospitalappmanagement\\repositories\\appointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|c:\\users\\prabhas.gundavolu\\onedrive - acuvate software private limited\\desktop\\hospital management project\\hospitalappmanagement\\hospitalappmanagement\\models\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|solutionrelative:hospitalappmanagement\\models\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|c:\\users\\prabhas.gundavolu\\onedrive - acuvate software private limited\\desktop\\hospital management project\\hospitalappmanagement\\hospitalappmanagement\\interfaces\\ireportrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|solutionrelative:hospitalappmanagement\\interfaces\\ireportrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|c:\\users\\prabhas.gundavolu\\onedrive - acuvate software private limited\\desktop\\hospital management project\\hospitalappmanagement\\hospitalappmanagement\\interfaces\\iappointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|solutionrelative:hospitalappmanagement\\interfaces\\iappointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|c:\\users\\prabhas.gundavolu\\onedrive - acuvate software private limited\\desktop\\hospital management project\\hospitalappmanagement\\hospitalappmanagement\\models\\reportmodels\\revenuereportdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|solutionrelative:hospitalappmanagement\\models\\reportmodels\\revenuereportdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|c:\\users\\prabhas.gundavolu\\onedrive - acuvate software private limited\\desktop\\hospital management project\\hospitalappmanagement\\hospitalappmanagement\\models\\reportmodels\\appointmentsummarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|solutionrelative:hospitalappmanagement\\models\\reportmodels\\appointmentsummarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|c:\\users\\prabhas.gundavolu\\onedrive - acuvate software private limited\\desktop\\hospital management project\\hospitalappmanagement\\hospitalappmanagement\\interfaces\\idoctorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|solutionrelative:hospitalappmanagement\\interfaces\\idoctorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|c:\\users\\prabhas.gundavolu\\onedrive - acuvate software private limited\\desktop\\hospital management project\\hospitalappmanagement\\hospitalappmanagement\\models\\appointments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|solutionrelative:hospitalappmanagement\\models\\appointments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|c:\\users\\prabhas.gundavolu\\onedrive - acuvate software private limited\\desktop\\hospital management project\\hospitalappmanagement\\hospitalappmanagement\\interfaces\\ipatientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FC9B68C-2DA2-3373-24B0-5391338DF505}|HospitalAppManagement\\HospitalAppManagement.csproj|solutionrelative:hospitalappmanagement\\interfaces\\ipatientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppointmentController.cs",
+              "DocumentMoniker": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Controllers\\AppointmentController.cs",
+              "RelativeDocumentMoniker": "HospitalAppManagement\\Controllers\\AppointmentController.cs",
+              "ToolTip": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Controllers\\AppointmentController.cs",
+              "RelativeToolTip": "HospitalAppManagement\\Controllers\\AppointmentController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T10:03:24.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DoctorService.cs",
+              "DocumentMoniker": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Services\\DoctorService.cs",
+              "RelativeDocumentMoniker": "HospitalAppManagement\\Services\\DoctorService.cs",
+              "ToolTip": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Services\\DoctorService.cs",
+              "RelativeToolTip": "HospitalAppManagement\\Services\\DoctorService.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA3wAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T07:05:30.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "HospitalAppManagement\\appsettings.json",
+              "ToolTip": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\appsettings.json",
+              "RelativeToolTip": "HospitalAppManagement\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-28T13:14:51.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PatientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Repositories\\PatientRepository.cs",
+              "RelativeDocumentMoniker": "HospitalAppManagement\\Repositories\\PatientRepository.cs",
+              "ToolTip": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Repositories\\PatientRepository.cs",
+              "RelativeToolTip": "HospitalAppManagement\\Repositories\\PatientRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAADwvysAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T05:57:49.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Models\\Patient.cs",
+              "RelativeDocumentMoniker": "HospitalAppManagement\\Models\\Patient.cs",
+              "ToolTip": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Models\\Patient.cs",
+              "RelativeToolTip": "HospitalAppManagement\\Models\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T13:17:54.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PatientService.cs",
+              "DocumentMoniker": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Services\\PatientService.cs",
+              "RelativeDocumentMoniker": "HospitalAppManagement\\Services\\PatientService.cs",
+              "ToolTip": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Services\\PatientService.cs",
+              "RelativeToolTip": "HospitalAppManagement\\Services\\PatientService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAowCwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T05:08:56.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Program.cs",
+              "RelativeDocumentMoniker": "HospitalAppManagement\\Program.cs",
+              "ToolTip": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Program.cs",
+              "RelativeToolTip": "HospitalAppManagement\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T12:30:05.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "HospitalAppManagement\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Properties\\launchSettings.json",
+              "RelativeToolTip": "HospitalAppManagement\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-02T09:32:07.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DbHelper.cs",
+              "DocumentMoniker": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Helper\\DbHelper.cs",
+              "RelativeDocumentMoniker": "HospitalAppManagement\\Helper\\DbHelper.cs",
+              "ToolTip": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Helper\\DbHelper.cs",
+              "RelativeToolTip": "HospitalAppManagement\\Helper\\DbHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T12:08:20.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ReportsController.cs",
+              "DocumentMoniker": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Controllers\\ReportsController.cs",
+              "RelativeDocumentMoniker": "HospitalAppManagement\\Controllers\\ReportsController.cs",
+              "ToolTip": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Controllers\\ReportsController.cs",
+              "RelativeToolTip": "HospitalAppManagement\\Controllers\\ReportsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T10:45:06.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ReportRepository.cs",
+              "DocumentMoniker": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Repositories\\ReportRepository.cs",
+              "RelativeDocumentMoniker": "HospitalAppManagement\\Repositories\\ReportRepository.cs",
+              "ToolTip": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Repositories\\ReportRepository.cs",
+              "RelativeToolTip": "HospitalAppManagement\\Repositories\\ReportRepository.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAkwA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T10:42:31.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Services\\ReportService.cs",
+              "RelativeDocumentMoniker": "HospitalAppManagement\\Services\\ReportService.cs",
+              "ToolTip": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Services\\ReportService.cs",
+              "RelativeToolTip": "HospitalAppManagement\\Services\\ReportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T10:43:54.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DoctorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Repositories\\DoctorRepository.cs",
+              "RelativeDocumentMoniker": "HospitalAppManagement\\Repositories\\DoctorRepository.cs",
+              "ToolTip": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Repositories\\DoctorRepository.cs",
+              "RelativeToolTip": "HospitalAppManagement\\Repositories\\DoctorRepository.cs",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAuwL4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T14:57:16.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppointmentService.cs",
+              "DocumentMoniker": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Services\\AppointmentService.cs",
+              "RelativeDocumentMoniker": "HospitalAppManagement\\Services\\AppointmentService.cs",
+              "ToolTip": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Services\\AppointmentService.cs",
+              "RelativeToolTip": "HospitalAppManagement\\Services\\AppointmentService.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T10:02:29.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PatientController.cs",
+              "DocumentMoniker": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Controllers\\PatientController.cs",
+              "RelativeDocumentMoniker": "HospitalAppManagement\\Controllers\\PatientController.cs",
+              "ToolTip": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Controllers\\PatientController.cs",
+              "RelativeToolTip": "HospitalAppManagement\\Controllers\\PatientController.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAowG4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T12:57:58.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DoctorController.cs",
+              "DocumentMoniker": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Controllers\\DoctorController.cs",
+              "RelativeDocumentMoniker": "HospitalAppManagement\\Controllers\\DoctorController.cs",
+              "ToolTip": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Controllers\\DoctorController.cs",
+              "RelativeToolTip": "HospitalAppManagement\\Controllers\\DoctorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T07:07:37.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Models\\Doctor.cs",
+              "RelativeDocumentMoniker": "HospitalAppManagement\\Models\\Doctor.cs",
+              "ToolTip": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Models\\Doctor.cs",
+              "RelativeToolTip": "HospitalAppManagement\\Models\\Doctor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T13:34:12.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AppointmentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Repositories\\AppointmentRepository.cs",
+              "RelativeDocumentMoniker": "HospitalAppManagement\\Repositories\\AppointmentRepository.cs",
+              "ToolTip": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Repositories\\AppointmentRepository.cs",
+              "RelativeToolTip": "HospitalAppManagement\\Repositories\\AppointmentRepository.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T14:59:32.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IAppointmentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Interfaces\\IAppointmentRepository.cs",
+              "RelativeDocumentMoniker": "HospitalAppManagement\\Interfaces\\IAppointmentRepository.cs",
+              "ToolTip": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Interfaces\\IAppointmentRepository.cs",
+              "RelativeToolTip": "HospitalAppManagement\\Interfaces\\IAppointmentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T14:59:55.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IReportRepository.cs",
+              "DocumentMoniker": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Interfaces\\IReportRepository.cs",
+              "RelativeDocumentMoniker": "HospitalAppManagement\\Interfaces\\IReportRepository.cs",
+              "ToolTip": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Interfaces\\IReportRepository.cs",
+              "RelativeToolTip": "HospitalAppManagement\\Interfaces\\IReportRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T10:41:57.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RevenueReportDto.cs",
+              "DocumentMoniker": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Models\\ReportModels\\RevenueReportDto.cs",
+              "RelativeDocumentMoniker": "HospitalAppManagement\\Models\\ReportModels\\RevenueReportDto.cs",
+              "ToolTip": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Models\\ReportModels\\RevenueReportDto.cs",
+              "RelativeToolTip": "HospitalAppManagement\\Models\\ReportModels\\RevenueReportDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T10:38:25.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AppointmentSummaryDto.cs",
+              "DocumentMoniker": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Models\\ReportModels\\AppointmentSummaryDto.cs",
+              "RelativeDocumentMoniker": "HospitalAppManagement\\Models\\ReportModels\\AppointmentSummaryDto.cs",
+              "ToolTip": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Models\\ReportModels\\AppointmentSummaryDto.cs",
+              "RelativeToolTip": "HospitalAppManagement\\Models\\ReportModels\\AppointmentSummaryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T10:37:53.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IDoctorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Interfaces\\IDoctorRepository.cs",
+              "RelativeDocumentMoniker": "HospitalAppManagement\\Interfaces\\IDoctorRepository.cs",
+              "ToolTip": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Interfaces\\IDoctorRepository.cs",
+              "RelativeToolTip": "HospitalAppManagement\\Interfaces\\IDoctorRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T14:56:41.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Appointments.cs",
+              "DocumentMoniker": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Models\\Appointments.cs",
+              "RelativeDocumentMoniker": "HospitalAppManagement\\Models\\Appointments.cs",
+              "ToolTip": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Models\\Appointments.cs",
+              "RelativeToolTip": "HospitalAppManagement\\Models\\Appointments.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T14:06:23.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IPatientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Interfaces\\IPatientRepository.cs",
+              "RelativeDocumentMoniker": "HospitalAppManagement\\Interfaces\\IPatientRepository.cs",
+              "ToolTip": "C:\\Users\\prabhas.gundavolu\\OneDrive - Acuvate Software Private Limited\\Desktop\\Hospital management project\\HospitalAppManagement\\HospitalAppManagement\\Interfaces\\IPatientRepository.cs",
+              "RelativeToolTip": "HospitalAppManagement\\Interfaces\\IPatientRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T14:08:01.975Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
